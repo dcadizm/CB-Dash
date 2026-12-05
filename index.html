@@ -17,6 +17,7 @@ section{margin-top:28px}.section-head{display:flex;justify-content:space-between
 .strip{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:8px 28px}.strip b{color:var(--accent)}
 .events{display:grid;gap:10px}.event{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:190px 1fr;gap:16px}.when{font-weight:750;color:var(--accent)}.event h3{margin:0 0 3px;font-size:18px}.event p{margin:0;color:var(--muted)}
 .quiet{color:var(--muted);margin:14px 2px 0;padding-left:20px}.error{background:var(--badbg);color:var(--bad);border-radius:16px;padding:18px}
+.weather{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;display:flex;flex-wrap:nowrap;gap:18px;overflow-x:auto;white-space:nowrap;font-size:15px}.weather .wday{display:inline-flex;align-items:center;gap:6px}.weather .dow{font-weight:750}.weather svg{width:20px;height:20px;flex:none}.weather .rainpct{font-weight:700}.weather .wet{color:#2470c9}.weather .cold{color:var(--warn);font-weight:750}.weather .freeze{color:var(--bad);font-weight:800}
 @media(max-width:640px){main{padding:20px 14px 40px}h1{font-size:36px}.event{grid-template-columns:1fr;gap:4px}.section-head{align-items:flex-start;flex-direction:column;gap:2px}}
 </style>
 </head>
@@ -27,6 +28,16 @@ section{margin-top:28px}.section-head{display:flex;justify-content:space-between
 </main>
 <script>
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+const ICONS={
+sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+partly:'<circle cx="8" cy="8" r="3"/><path d="M8 2v1.5M2 8h1.5M3.8 3.8l1 1M12.2 3.8l-1 1"/><path d="M10 20h8.5a3.5 3.5 0 0 0 .4-6.97A5.5 5.5 0 0 0 8.2 14 3.2 3.2 0 0 0 10 20z"/>',
+cloudy:'<path d="M7 19h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 12.5 3.5 3.5 0 0 0 7 19z"/>',
+showers:'<path d="M7 15h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 8.5 3.5 3.5 0 0 0 7 15z"/><path d="M9 18l-1 2.5M15 18l-1 2.5"/>',
+rain:'<path d="M7 15h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 8.5 3.5 3.5 0 0 0 7 15z"/><path d="M8 18l-1 2.5M12 18l-1 2.5M16 18l-1 2.5"/>',
+fog:'<path d="M7 13h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 6.5 3.5 3.5 0 0 0 7 13z"/><path d="M5 17h14M7 21h10"/>',
+snow:'<path d="M7 15h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 8.5 3.5 3.5 0 0 0 7 15z"/><path d="M8 19h.01M12 20h.01M16 19h.01"/>',
+thunder:'<path d="M7 14h10.5a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.2 7.5 3.5 3.5 0 0 0 7 14z"/><path d="M13 14l-2.5 4H13l-1.5 4 4.5-5.5H13z"/>'};
+const icon=name=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 24');s.setAttribute('fill','none');s.setAttribute('stroke','currentColor');s.setAttribute('stroke-width','2');s.setAttribute('stroke-linecap','round');s.setAttribute('stroke-linejoin','round');s.setAttribute('aria-hidden','true');s.innerHTML=ICONS[name]||ICONS.cloudy;return s};
 fetch('data.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
  document.title=d.title+' — '+d.subtitle;
  document.getElementById('title').textContent=d.title;
@@ -42,6 +53,7 @@ fetch('data.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);ret
  for(const e of d.sports.events){const c=el('article','event');const body=el('div');body.append(el('h3',null,e.title),el('p',null,e.detail));c.append(el('div','when',e.when),body);events.append(c)}
  ss.append(events);
  if(d.sports.quiet?.length){const q=el('ul','quiet');for(const item of d.sports.quiet)q.append(el('li',null,item));ss.append(q)}
+ if(d.weather?.days?.length){const w=el('div','weather');w.setAttribute('aria-label','Redmond weather');for(const day of d.weather.days){const item=el('span','wday');item.append(el('span','dow',day.day),icon(day.icon));if(day.rain>=20)item.append(el('span','rainpct'+(day.rain>=40?' wet':''),day.rain+'%'));const temps=el('span');temps.append(day.high+'/');temps.append(el('span',day.low<=32?'freeze':day.low<=41?'cold':'',String(day.low)));temps.append('°');item.append(temps);w.append(item)}app.append(w)}
  app.append(ss,fs);
 }).catch(()=>{document.getElementById('app').replaceChildren(el('div','error','Dashboard data could not be loaded. Refresh to try again.'))});
 </script>
