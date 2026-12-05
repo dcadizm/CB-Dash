@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CB-Dash — Weekend activities</title>
+<meta name="description" content="Weekend fishing and sports dashboard">
+<style>
+:root{color-scheme:light dark;--bg:#eef2f0;--card:#fff;--text:#17211c;--muted:#5d6b63;--line:#d8e0da;--accent:#16724c;--bad:#b42318;--badbg:#fdecea;--warn:#9a6700;--warnbg:#fff4d6;--good:#16724c;--goodbg:#e5f4ec}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1310;--card:#16201a;--text:#edf4ef;--muted:#a7b5ab;--line:#2a3830;--accent:#62c997;--bad:#ff9a8f;--badbg:#3a1d1a;--warn:#ffd479;--warnbg:#3a2f14;--good:#7ce0ae;--goodbg:#173327}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 48px}header{margin:8px 2px 24px}h1{font-size:42px;line-height:1;margin:0;letter-spacing:-.03em}.sub{color:var(--muted);margin-top:8px;font-size:18px}
+section{margin-top:28px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 2px 12px}h2{font-size:24px;margin:0}.updated{color:var(--muted);font-size:14px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 28px rgb(0 0 0/.06)}
+.day{color:var(--muted);font-weight:650}.verdict{display:inline-block;margin:10px 0 8px;padding:5px 12px;border-radius:999px;font-weight:800;letter-spacing:.02em}.bad{color:var(--bad);background:var(--badbg)}.warn{color:var(--warn);background:var(--warnbg)}.good{color:var(--good);background:var(--goodbg)}
+.summary{margin:4px 0 16px}dl{margin:0;display:grid;gap:9px}dl div{display:flex;justify-content:space-between;gap:18px;border-top:1px solid var(--line);padding-top:9px}dt{color:var(--muted)}dd{margin:0;font-weight:650;text-align:right}
+.strip{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:8px 28px}.strip b{color:var(--accent)}
+.events{display:grid;gap:10px}.event{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;grid-template-columns:190px 1fr;gap:16px}.when{font-weight:750;color:var(--accent)}.event h3{margin:0 0 3px;font-size:18px}.event p{margin:0;color:var(--muted)}
+.quiet{color:var(--muted);margin:14px 2px 0;padding-left:20px}.error{background:var(--badbg);color:var(--bad);border-radius:16px;padding:18px}
+@media(max-width:640px){main{padding:20px 14px 40px}h1{font-size:36px}.event{grid-template-columns:1fr;gap:4px}.section-head{align-items:flex-start;flex-direction:column;gap:2px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1 id="title">CB-Dash</h1><div class="sub" id="subtitle">Weekend activities dashboard</div></header>
+<div id="app">Loading…</div>
+</main>
+<script>
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
+fetch('data.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ document.title=d.title+' — '+d.subtitle;
+ document.getElementById('title').textContent=d.title;
+ document.getElementById('subtitle').textContent=d.subtitle+' · '+d.weekend;
+ const app=document.getElementById('app');app.replaceChildren();
+ const fs=el('section');const fh=el('div','section-head');fh.append(el('h2',null,d.fishing.title),el('div','updated','Updated '+d.fishing.updated));fs.append(fh);
+ const grid=el('div','grid');
+ for(const day of d.fishing.days){const c=el('article','card');c.append(el('div','day',day.day+' · '+day.date),el('div','verdict '+day.tone,day.verdict),el('p','summary',day.summary));const dl=el('dl');for(const [k,v] of day.facts){const row=el('div');row.append(el('dt',null,k),el('dd',null,v));dl.append(row)}c.append(dl);grid.append(c)}
+ fs.append(grid);
+ const strip=el('div','strip');const water=el('span');water.append('Water ',el('b',null,d.fishing.water));const cloth=el('span');cloth.append(el('b',null,d.fishing.clothing));strip.append(water,cloth);fs.append(strip);app.append(fs);
+ const ss=el('section');const sh=el('div','section-head');sh.append(el('h2',null,d.sports.title),el('div','updated',d.sports.timezone+' · Updated '+d.sports.updated));ss.append(sh);
+ const events=el('div','events');
+ for(const e of d.sports.events){const c=el('article','event');const body=el('div');body.append(el('h3',null,e.title),el('p',null,e.detail));c.append(el('div','when',e.when),body);events.append(c)}
+ ss.append(events);
+ if(d.sports.quiet?.length){const q=el('ul','quiet');for(const item of d.sports.quiet)q.append(el('li',null,item));ss.append(q)}
+ app.append(ss);
+}).catch(()=>{document.getElementById('app').replaceChildren(el('div','error','Dashboard data could not be loaded. Refresh to try again.'))});
+</script>
+</body>
+</html>
