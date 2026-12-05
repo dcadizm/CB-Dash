@@ -36,13 +36,13 @@ fetch('data.json?v='+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);ret
  const grid=el('div','grid');
  for(const day of d.fishing.days){const c=el('article','card');c.append(el('div','day',day.day+' · '+day.date),el('div','verdict '+day.tone,day.verdict),el('p','summary',day.summary));const dl=el('dl');for(const [k,v] of day.facts){const row=el('div');row.append(el('dt',null,k),el('dd',null,v));dl.append(row)}c.append(dl);grid.append(c)}
  fs.append(grid);
- const strip=el('div','strip');const water=el('span');water.append('Water ',el('b',null,d.fishing.water));const cloth=el('span');cloth.append(el('b',null,d.fishing.clothing));strip.append(water,cloth);fs.append(strip);app.append(fs);
+ const strip=el('div','strip');const water=el('span');water.append('Water ',el('b',null,d.fishing.water));const cloth=el('span');cloth.append(el('b',null,d.fishing.clothing));strip.append(water,cloth);fs.append(strip);
  const ss=el('section');const sh=el('div','section-head');sh.append(el('h2',null,d.sports.title),el('div','updated',d.sports.timezone+' · Updated '+d.sports.updated));ss.append(sh);
  const events=el('div','events');
  for(const e of d.sports.events){const c=el('article','event');const body=el('div');body.append(el('h3',null,e.title),el('p',null,e.detail));c.append(el('div','when',e.when),body);events.append(c)}
  ss.append(events);
  if(d.sports.quiet?.length){const q=el('ul','quiet');for(const item of d.sports.quiet)q.append(el('li',null,item));ss.append(q)}
- app.append(ss);
+ app.append(ss,fs);
 }).catch(()=>{document.getElementById('app').replaceChildren(el('div','error','Dashboard data could not be loaded. Refresh to try again.'))});
 </script>
 </body>
