@@ -1,1 +1,214 @@
-{"fishing": {"clothing": "Drysuit both days", "days": [{"date": "Dec 12", "day": "Saturday", "facts": [["Humidity", "99 / 98 / 96% at 8–10am"], ["Rain", "11–17%"], ["Wind", "1 mph"], ["Air", "39–45°F"], ["Thunder", "None"]], "summary": "Dense-fog tell 8–10am. An ~11am start dodges it. Monday early look — forecast can shift.", "tone": "bad", "verdict": "NO-GO"}, {"date": "Dec 13", "day": "Sunday", "facts": [["Rain", "54% 8–9am, 66% from 10am"], ["Wind", "5–6 mph"], ["Humidity", "97 / 97 / 96% at 8–10am"], ["Air", "42–48°F"], ["Thunder", "None"]], "summary": "Light rain likely through the window. No early dodge. Monday early look — forecast can shift.", "tone": "bad", "verdict": "NO-GO"}], "title": "Lake Sammamish fishing", "updated": "Mon Dec 7", "water": "51°F"}, "sports": {"events": [{"when": "Thu Dec 10 · 1:00 PM PT", "title": "Colo Colo vs O'Higgins", "detail": "Copa Chile semifinal, leg 2 (agg. 5–2) · HBO Max"}, {"when": "Thu Dec 10 · 5:15 PM PT", "title": "Vikings at Patriots", "detail": "Thursday Night Football · Prime Video"}, {"when": "Sat Dec 12 · 6:00 PM PT", "title": "UFC 335, Las Vegas", "detail": "Charles Oliveira (#3, BMF champion) vs Diego Lopes (unranked at lightweight). Co-main: Alex Pereira vs Sergei Pavlovich (#3). Paramount+.", "highlight": "Chilean fight: Christopher Ewert vs Damian Pinas — light heavyweight, main card, ~6:20 PM PT"}, {"when": "Sun Dec 13 · 1:25 PM PT", "title": "Giants at Seahawks", "detail": "NFL · FOX"}, {"when": "Sun Dec 13 · 5:20 PM PT", "title": "Bills at Packers", "detail": "Sunday Night Football · NBC"}, {"when": "Mon Dec 14 · 5:15 PM PT", "title": "Steelers at Jaguars", "detail": "Monday Night Football · ESPN"}], "quiet": ["La Roja: no match this weekend", "Los Cóndores: no match this weekend", "CF Montréal / Alexis Sánchez: no match, season over", "Sounders: no match, season over", "F1: no race, season over — next Bahrain GP, Mar 14, 2027"], "results": {"items": [{"text": "Chiefs 17–10 Rams", "when": "Thu 3"}, {"text": "Hadjar pole (1:23.956)", "when": "Sat 5"}, {"text": "Kopylov def. Adesanya (UD); Garry def. Amosov (TKO R4)", "when": "Sat 5"}, {"text": "Verstappen, Piastri, Antonelli", "when": "Sun 6"}, {"text": "Packers 33–20 Saints", "when": "Sun 6"}, {"text": "Cobresal 1–0 Colo Colo", "when": "Sun 6"}, {"text": "Steelers 13–10 Texans", "when": "Sun 6"}, {"text": "Seahawks 36–10 Cowboys", "when": "Mon 7"}], "label": "Dec 3–7", "updated": "Tue Dec 8"}, "timezone": "Seattle time (PT)", "title": "Weekend sports", "updated": "Wed Dec 9"}, "subtitle": "Weekend activities dashboard", "title": "CB-Dash", "weather": {"title": "Redmond weather", "updated": "Wed Dec 9", "days": [{"day": "Thu 10", "date": "Dec 10", "icon": "rain", "rain": 98, "high": 55, "low": 39}, {"day": "Fri 11", "date": "Dec 11", "icon": "showers", "rain": 51, "high": 46, "low": 35}, {"day": "Sat 12", "date": "Dec 12", "icon": "cloudy", "rain": 80, "high": 45, "low": 39}, {"day": "Sun 13", "date": "Dec 13", "icon": "rain", "rain": 77, "high": 48, "low": 41}, {"day": "Mon 14", "date": "Dec 14", "icon": "rain", "rain": 77, "high": 50, "low": 43}]}, "weekend": "Dec 10–14, 2026"}
+{
+  "fishing": {
+    "title": "Lake Sammamish fishing",
+    "updated": "Fri Dec 11",
+    "water": "51°F",
+    "clothing": "Drysuit both days",
+    "days": [
+      {
+        "day": "Saturday",
+        "date": "Dec 12",
+        "verdict": "NO-GO",
+        "tone": "bad",
+        "summary": "Dense fog 8–10am, unchanged from Monday. An ~11am start dodges it.",
+        "facts": [
+          [
+            "Fog",
+            "Areas/patchy fog 8–10am"
+          ],
+          [
+            "Humidity",
+            "100% 8–10am, 95% 11am"
+          ],
+          [
+            "Rain",
+            "0–1%"
+          ],
+          [
+            "Wind",
+            "1 mph SE/SSE"
+          ],
+          [
+            "Air",
+            "34–43°F"
+          ],
+          [
+            "Water+air",
+            "85–94°F"
+          ],
+          [
+            "Thunder",
+            "None"
+          ]
+        ]
+      },
+      {
+        "day": "Sunday",
+        "date": "Dec 13",
+        "verdict": "NO-GO",
+        "tone": "bad",
+        "summary": "Light rain all window, worse than Monday (54–66%). No early dodge.",
+        "facts": [
+          [
+            "Rain",
+            "95–96% 8am–1pm, light rain"
+          ],
+          [
+            "Wind",
+            "5–6 mph S"
+          ],
+          [
+            "Humidity",
+            "97–100%"
+          ],
+          [
+            "Air",
+            "44–46°F"
+          ],
+          [
+            "Water+air",
+            "95–97°F"
+          ],
+          [
+            "Thunder",
+            "None"
+          ]
+        ]
+      }
+    ]
+  },
+  "sports": {
+    "events": [
+      {
+        "when": "Thu Dec 10 · 1:00 PM PT",
+        "title": "Colo Colo vs O'Higgins",
+        "detail": "Copa Chile semifinal, leg 2 (agg. 5–2) · HBO Max",
+        "result": "Result: Colo Colo 3–0 O'Higgins (8–2 agg.)"
+      },
+      {
+        "when": "Thu Dec 10 · 5:15 PM PT",
+        "title": "Vikings at Patriots",
+        "detail": "Thursday Night Football · Prime Video",
+        "result": "Result: Vikings 10–9 Patriots"
+      },
+      {
+        "when": "Sat Dec 12 · 6:00 PM PT",
+        "title": "UFC 335, Las Vegas",
+        "detail": "Charles Oliveira (#3, BMF champion) vs Diego Lopes (unranked at lightweight). Co-main: Alex Pereira vs Sergei Pavlovich (#3). Paramount+.",
+        "highlight": "Chilean fight: Christopher Ewert vs Damian Pinas — light heavyweight, main card, ~6:20 PM PT"
+      },
+      {
+        "when": "Sun Dec 13 · 1:25 PM PT",
+        "title": "Giants at Seahawks",
+        "detail": "NFL · FOX"
+      },
+      {
+        "when": "Sun Dec 13 · 5:20 PM PT",
+        "title": "Bills at Packers",
+        "detail": "Sunday Night Football · NBC"
+      },
+      {
+        "when": "Mon Dec 14 · 5:15 PM PT",
+        "title": "Steelers at Jaguars",
+        "detail": "Monday Night Football · ESPN"
+      }
+    ],
+    "quiet": [
+      "La Roja: no match this weekend",
+      "Los Cóndores: no match this weekend",
+      "CF Montréal / Alexis Sánchez: no match, season over",
+      "Sounders: no match, season over",
+      "F1: no race, season over — next Bahrain GP, Mar 14, 2027"
+    ],
+    "results": {
+      "items": [
+        {
+          "text": "Chiefs 17–10 Rams",
+          "when": "Thu 3"
+        },
+        {
+          "text": "Hadjar pole (1:23.956)",
+          "when": "Sat 5"
+        },
+        {
+          "text": "Kopylov def. Adesanya (UD); Garry def. Amosov (TKO R4)",
+          "when": "Sat 5"
+        },
+        {
+          "text": "Verstappen, Piastri, Antonelli",
+          "when": "Sun 6"
+        },
+        {
+          "text": "Packers 33–20 Saints",
+          "when": "Sun 6"
+        },
+        {
+          "text": "Cobresal 1–0 Colo Colo",
+          "when": "Sun 6"
+        },
+        {
+          "text": "Steelers 13–10 Texans",
+          "when": "Sun 6"
+        },
+        {
+          "text": "Seahawks 36–10 Cowboys",
+          "when": "Mon 7"
+        }
+      ],
+      "label": "Dec 3–7",
+      "updated": "Tue Dec 8"
+    },
+    "timezone": "Seattle time (PT)",
+    "title": "Weekend sports",
+    "updated": "Wed Dec 9"
+  },
+  "subtitle": "Weekend activities dashboard",
+  "title": "CB-Dash",
+  "weather": {
+    "title": "Redmond weather",
+    "updated": "Fri Dec 11",
+    "days": [
+      {
+        "day": "Thu 10",
+        "date": "Dec 10",
+        "icon": "rain",
+        "rain": 98,
+        "high": 55,
+        "low": 39
+      },
+      {
+        "day": "Fri 11",
+        "date": "Dec 11",
+        "icon": "showers",
+        "rain": 47,
+        "high": 46,
+        "low": 34
+      },
+      {
+        "day": "Sat 12",
+        "date": "Dec 12",
+        "icon": "fog",
+        "rain": 95,
+        "high": 44,
+        "low": 37
+      },
+      {
+        "day": "Sun 13",
+        "date": "Dec 13",
+        "icon": "rain",
+        "rain": 95,
+        "high": 49,
+        "low": 44
+      },
+      {
+        "day": "Mon 14",
+        "date": "Dec 14",
+        "icon": "rain",
+        "rain": 86,
+        "high": 53,
+        "low": 43
+      }
+    ]
+  },
+  "weekend": "Dec 10–14, 2026"
+}
