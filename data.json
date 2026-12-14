@@ -1,40 +1,36 @@
 {
   "fishing": {
     "title": "Lake Sammamish fishing",
-    "updated": "Fri Dec 11",
-    "water": "51°F",
+    "updated": "Mon Dec 14",
+    "water": "50°F",
     "clothing": "Drysuit both days",
     "days": [
       {
         "day": "Saturday",
-        "date": "Dec 12",
+        "date": "Dec 19",
         "verdict": "NO-GO",
         "tone": "bad",
-        "summary": "Dense fog 8–10am, unchanged from Monday. An ~11am start dodges it.",
+        "summary": "Light rain likely and 9–12 mph south wind all window. No early dodge; Monday early look, can shift.",
         "facts": [
           [
-            "Fog",
-            "Areas/patchy fog 8–10am"
-          ],
-          [
-            "Humidity",
-            "100% 8–10am, 95% 11am"
-          ],
-          [
             "Rain",
-            "0–1%"
+            "71–72% 8am–1pm, light rain likely"
           ],
           [
             "Wind",
-            "1 mph SE/SSE"
+            "9–12 mph S, rough southerly"
+          ],
+          [
+            "Humidity",
+            "86–94%"
           ],
           [
             "Air",
-            "34–43°F"
+            "43–47°F"
           ],
           [
             "Water+air",
-            "85–94°F"
+            "93–97°F"
           ],
           [
             "Thunder",
@@ -44,30 +40,30 @@
       },
       {
         "day": "Sunday",
-        "date": "Dec 13",
+        "date": "Dec 20",
         "verdict": "NO-GO",
         "tone": "bad",
-        "summary": "Light rain all window, worse than Monday (54–66%). No early dodge.",
+        "summary": "Rain/snow likely, 52–68% all window. No early dodge; Monday early look, can shift.",
         "facts": [
           [
-            "Rain",
-            "95–96% 8am–1pm, light rain"
+            "Rain/snow",
+            "52% 8–9am, 68% 10am–1pm"
           ],
           [
             "Wind",
-            "5–6 mph S"
+            "3 mph S"
           ],
           [
             "Humidity",
-            "97–100%"
+            "86–99%"
           ],
           [
             "Air",
-            "44–46°F"
+            "38–44°F"
           ],
           [
             "Water+air",
-            "95–97°F"
+            "88–94°F"
           ],
           [
             "Thunder",
@@ -95,17 +91,20 @@
         "when": "Sat Dec 12 · 6:00 PM PT",
         "title": "UFC 335, Las Vegas",
         "detail": "Charles Oliveira (#3, BMF champion) vs Diego Lopes (unranked at lightweight). Co-main: Alex Pereira vs Sergei Pavlovich (#3). Paramount+.",
-        "highlight": "Chilean fight: Christopher Ewert vs Damian Pinas — light heavyweight, main card, ~6:20 PM PT"
+        "highlight": "Chilean fight: Christopher Ewert vs Damian Pinas — light heavyweight, main card, ~6:20 PM PT",
+        "result": "Result: Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert"
       },
       {
         "when": "Sun Dec 13 · 1:25 PM PT",
         "title": "Giants at Seahawks",
-        "detail": "NFL · FOX"
+        "detail": "NFL · FOX",
+        "result": "Result: Seahawks 38–10 Giants"
       },
       {
         "when": "Sun Dec 13 · 5:20 PM PT",
         "title": "Bills at Packers",
-        "detail": "Sunday Night Football · NBC"
+        "detail": "Sunday Night Football · NBC",
+        "result": "Result: Bills 40–37 Packers"
       },
       {
         "when": "Mon Dec 14 · 5:15 PM PT",
@@ -210,5 +209,5 @@
       }
     ]
   },
-  "weekend": "Dec 10–14, 2026"
+  "weekend": "Dec 19–20, 2026"
 }
