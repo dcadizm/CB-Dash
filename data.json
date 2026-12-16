@@ -76,136 +76,123 @@
   "sports": {
     "events": [
       {
-        "when": "Thu Dec 10 · 1:00 PM PT",
-        "title": "Colo Colo vs O'Higgins",
-        "detail": "Copa Chile semifinal, leg 2 (agg. 5–2) · HBO Max",
-        "result": "Result: Colo Colo 3–0 O'Higgins (8–2 agg.)"
+        "when": "Thu Dec 17 · 5:15 PM PT",
+        "title": "49ers at Chargers",
+        "detail": "Thursday Night Football · Prime Video"
       },
       {
-        "when": "Thu Dec 10 · 5:15 PM PT",
-        "title": "Vikings at Patriots",
-        "detail": "Thursday Night Football · Prime Video",
-        "result": "Result: Vikings 10–9 Patriots"
+        "when": "Sat Dec 19 · 2:00 PM PT",
+        "title": "Seahawks at Eagles",
+        "detail": "NFL · FOX"
       },
       {
-        "when": "Sat Dec 12 · 6:00 PM PT",
-        "title": "UFC 335, Las Vegas",
-        "detail": "Charles Oliveira (#3, BMF champion) vs Diego Lopes (unranked at lightweight). Co-main: Alex Pereira vs Sergei Pavlovich (#3). Paramount+.",
-        "highlight": "Chilean fight: Christopher Ewert vs Damian Pinas — light heavyweight, main card, ~6:20 PM PT",
-        "result": "Result: Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert"
+        "when": "Sun Dec 20 · 10:00 AM PT",
+        "title": "Dolphins at Packers",
+        "detail": "NFL · FOX"
       },
       {
-        "when": "Sun Dec 13 · 1:25 PM PT",
-        "title": "Giants at Seahawks",
-        "detail": "NFL · FOX",
-        "result": "Result: Seahawks 38–10 Giants"
+        "when": "Sun Dec 20 · 5:20 PM PT",
+        "title": "Lions at Vikings",
+        "detail": "Sunday Night Football · NBC"
       },
       {
-        "when": "Sun Dec 13 · 5:20 PM PT",
-        "title": "Bills at Packers",
-        "detail": "Sunday Night Football · NBC",
-        "result": "Result: Bills 40–37 Packers"
-      },
-      {
-        "when": "Mon Dec 14 · 5:15 PM PT",
-        "title": "Steelers at Jaguars",
-        "detail": "Monday Night Football · ESPN"
+        "when": "Mon Dec 21 · 5:15 PM PT",
+        "title": "Patriots at Chiefs",
+        "detail": "Monday Night Football · ESPN/ABC"
       }
     ],
     "quiet": [
-      "La Roja: no match this weekend",
-      "Los Cóndores: no match this weekend",
-      "CF Montréal / Alexis Sánchez: no match, season over",
-      "Sounders: no match, season over",
+      "La Roja: no match this weekend — next fixture not announced (Mar 2027 FIFA window)",
+      "Los Cóndores: no match this weekend — next fixture not announced",
+      "Colo Colo: no match, season over — lost Copa Chile final Dec 13",
+      "CF Montréal / Alexis Sánchez: no match, season over — next Feb 21, 2027 at Charlotte",
+      "Sounders: no match, season over — next Feb 21, 2027 vs Real Salt Lake",
+      "UFC: no card this weekend — next Jan 16, 2027, Dallas",
       "F1: no race, season over — next Bahrain GP, Mar 14, 2027"
     ],
     "results": {
+      "label": "Dec 10–14",
+      "updated": "Wed Dec 16",
       "items": [
         {
-          "text": "Chiefs 17–10 Rams",
-          "when": "Thu 3"
+          "when": "Thu 10",
+          "text": "Colo Colo 3–0 O'Higgins (8–2 agg.)"
         },
         {
-          "text": "Hadjar pole (1:23.956)",
-          "when": "Sat 5"
+          "when": "Thu 10",
+          "text": "Vikings 10–9 Patriots"
         },
         {
-          "text": "Kopylov def. Adesanya (UD); Garry def. Amosov (TKO R4)",
-          "when": "Sat 5"
+          "when": "Sat 12",
+          "text": "Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert"
         },
         {
-          "text": "Verstappen, Piastri, Antonelli",
-          "when": "Sun 6"
+          "when": "Sun 13",
+          "text": "Universidad de Chile 1–1 Colo Colo (3–2 pens, Copa Chile final)"
         },
         {
-          "text": "Packers 33–20 Saints",
-          "when": "Sun 6"
+          "when": "Sun 13",
+          "text": "Seahawks 38–10 Giants"
         },
         {
-          "text": "Cobresal 1–0 Colo Colo",
-          "when": "Sun 6"
+          "when": "Sun 13",
+          "text": "Bills 40–37 Packers"
         },
         {
-          "text": "Steelers 13–10 Texans",
-          "when": "Sun 6"
-        },
-        {
-          "text": "Seahawks 36–10 Cowboys",
-          "when": "Mon 7"
+          "when": "Mon 14",
+          "text": "Jaguars 27–9 Steelers"
         }
-      ],
-      "label": "Dec 3–7",
-      "updated": "Tue Dec 8"
+      ]
     },
     "timezone": "Seattle time (PT)",
     "title": "Weekend sports",
-    "updated": "Wed Dec 9"
+    "updated": "Wed Dec 16"
   },
   "subtitle": "Weekend activities dashboard",
   "title": "CB-Dash",
   "weather": {
     "title": "Redmond weather",
-    "updated": "Fri Dec 11",
+    "updated": "Wed Dec 16",
     "days": [
       {
-        "day": "Thu 10",
-        "date": "Dec 10",
+        "day": "Thu 17",
+        "date": "Dec 17",
         "icon": "rain",
-        "rain": 98,
-        "high": 55,
-        "low": 39
+        "rain": 100,
+        "high": 50,
+        "low": 45
       },
       {
-        "day": "Fri 11",
-        "date": "Dec 11",
-        "icon": "showers",
-        "rain": 47,
+        "day": "Fri 18",
+        "date": "Dec 18",
+        "icon": "rain",
+        "rain": 91,
+        "high": 50,
+        "low": 40
+      },
+      {
+        "day": "Sat 19",
+        "date": "Dec 19",
+        "icon": "rain",
+        "rain": 82,
         "high": 46,
         "low": 34
       },
       {
-        "day": "Sat 12",
-        "date": "Dec 12",
-        "icon": "fog",
-        "rain": 95,
-        "high": 44,
-        "low": 37
+        "day": "Sun 20",
+        "date": "Dec 20",
+        "icon": "rain",
+        "rain": 72,
+        "high": 42,
+        "low": 32
       },
       {
-        "day": "Sun 13",
-        "date": "Dec 13",
-        "icon": "rain",
-        "rain": 95,
-        "high": 49,
-        "low": 44
-      },
-      {
-        "day": "Mon 14",
-        "date": "Dec 14",
-        "icon": "rain",
-        "rain": 86,
-        "high": 53,
-        "low": 43
+        "day": "Mon 21",
+        "date": "Dec 21",
+        "icon": "showers",
+        "rain": 35,
+        "high": 41,
+        "low": 30
       }
     ]
   },
