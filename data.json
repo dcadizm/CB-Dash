@@ -1,53 +1,14 @@
 {
   "fishing": {
-    "title": "Lake Sammamish fishing",
-    "updated": "Mon Dec 14",
-    "water": "50°F",
     "clothing": "Drysuit both days",
     "days": [
       {
-        "day": "Saturday",
         "date": "Dec 19",
-        "verdict": "NO-GO",
-        "tone": "bad",
-        "summary": "Light rain likely and 9–12 mph south wind all window. No early dodge; Monday early look, can shift.",
+        "day": "Saturday",
         "facts": [
           [
             "Rain",
-            "71–72% 8am–1pm, light rain likely"
-          ],
-          [
-            "Wind",
-            "9–12 mph S, rough southerly"
-          ],
-          [
-            "Humidity",
-            "86–94%"
-          ],
-          [
-            "Air",
-            "43–47°F"
-          ],
-          [
-            "Water+air",
-            "93–97°F"
-          ],
-          [
-            "Thunder",
-            "None"
-          ]
-        ]
-      },
-      {
-        "day": "Sunday",
-        "date": "Dec 20",
-        "verdict": "NO-GO",
-        "tone": "bad",
-        "summary": "Rain/snow likely, 52–68% all window. No early dodge; Monday early look, can shift.",
-        "facts": [
-          [
-            "Rain/snow",
-            "52% 8–9am, 68% 10am–1pm"
+            "67% 8am, 36–50% 9am–1pm, light rain"
           ],
           [
             "Wind",
@@ -55,50 +16,173 @@
           ],
           [
             "Humidity",
-            "86–99%"
+            "96–100%"
           ],
           [
             "Air",
-            "38–44°F"
+            "40–44°F"
           ],
           [
             "Water+air",
-            "88–94°F"
+            "90–94°F"
           ],
           [
             "Thunder",
             "None"
           ]
-        ]
+        ],
+        "summary": "Light rain likely at 8am, chance after; wind dropped since Monday but rain still decides. No early dodge.",
+        "tone": "bad",
+        "verdict": "NO-GO"
+      },
+      {
+        "date": "Dec 20",
+        "day": "Sunday",
+        "facts": [
+          [
+            "Rain/snow",
+            "71–74% 8am–1pm"
+          ],
+          [
+            "Wind",
+            "1–3 mph NNE"
+          ],
+          [
+            "Humidity",
+            "100%"
+          ],
+          [
+            "Air",
+            "35–39°F"
+          ],
+          [
+            "Water+air",
+            "85–89°F"
+          ],
+          [
+            "Thunder",
+            "None"
+          ]
+        ],
+        "summary": "Rain/snow likely all window, worse than Monday. No early dodge.",
+        "tone": "bad",
+        "verdict": "NO-GO"
       }
-    ]
+    ],
+    "title": "Lake Sammamish fishing",
+    "updated": "Fri Dec 18",
+    "water": "50°F"
   },
   "sports": {
     "events": [
       {
-        "when": "Thu Dec 17 · 5:15 PM PT",
+        "detail": "Thursday Night Football · Prime Video",
+        "result": "Result: 49ers 31–21 Chargers",
         "title": "49ers at Chargers",
-        "detail": "Thursday Night Football · Prime Video"
+        "when": "Thu Dec 17 · 5:15 PM PT"
       },
       {
-        "when": "Sat Dec 19 · 2:00 PM PT",
+        "detail": "NFL · FOX",
+        "news": [
+          {
+            "source": "Philadelphia Eagles",
+            "title": "Eagles injury report: Goedert, Cooper, Ringo, Woolen out; Seahawks' Lawrence, Okada, Pritchett out",
+            "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15"
+          },
+          {
+            "source": "Bleacher Report",
+            "title": "Sirianni confirms Joe Milton III remains Eagles' starting QB vs. Seahawks (Hurts out for season)",
+            "url": "https://bleacherreport.com/articles/25545637-joe-miltons-qb1-status-clarified-eagles-nick-sirianni-after-being-pulled-loss-colts"
+          },
+          {
+            "source": "NBC Sports",
+            "title": "Dallas Goedert ruled out, won't return vs. Seahawks on Saturday",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-ruled-out-wont-return-vs-seahawks-on-saturday"
+          },
+          {
+            "source": "Seattle Seahawks",
+            "title": "Official Seahawks injury report table for Week 15 at Eagles",
+            "url": "https://www.seahawks.com/team/injury-report/"
+          }
+        ],
         "title": "Seahawks at Eagles",
-        "detail": "NFL · FOX"
+        "when": "Sat Dec 19 · 2:00 PM PT"
       },
       {
-        "when": "Sun Dec 20 · 10:00 AM PT",
+        "detail": "NFL · FOX",
+        "news": [
+          {
+            "source": "Green Bay Packers",
+            "title": "Packers list three questionable, rule out four vs. Dolphins (official Week 15 injury report)",
+            "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+          },
+          {
+            "source": "Palm Beach Post",
+            "title": "Malik Willis status: Dolphins QB uncertain for Packers game, decision expected after Friday practice",
+            "url": "https://www.palmbeachpost.com/story/sports/nfl/dolphins/2026/12/18/malik-willis-status-for-dolphins-at-packers-game-updated-by-jeff-hafley/93293814007/"
+          },
+          {
+            "source": "Packers Wire",
+            "title": "Breaking down Packers' final injury report of Week 15 vs. Dolphins",
+            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/18/breaking-down-packers-final-injury-report-of-week-15-vs-dolphins/93300658007/"
+          },
+          {
+            "source": "Green Bay Press-Gazette",
+            "title": "Packers face former quarterbacks Willis and McCord; what to know about Dolphins game, incl. Lambeau weather",
+            "url": "https://www.greenbaypressgazette.com/story/sports/nfl/packers/fans/2026/12/17/packers-host-dolphins-in-crucial-must-win-game-to-make-playoffs-green-bay-miami/93172882007/"
+          }
+        ],
         "title": "Dolphins at Packers",
-        "detail": "NFL · FOX"
+        "when": "Sun Dec 20 · 10:00 AM PT"
       },
       {
-        "when": "Sun Dec 20 · 5:20 PM PT",
+        "detail": "Sunday Night Football · NBC",
+        "news": [
+          {
+            "source": "Minnesota Vikings",
+            "title": "Final injury report: T.J. Hockenson questionable; seven Lions ruled out",
+            "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
+          },
+          {
+            "source": "NBC Sports",
+            "title": "Jahmyr Gibbs cleared to play; Isiah Pacheco and Sione Vaki ruled out",
+            "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/hockenson-illness-chest-questionable-for-week-15"
+          },
+          {
+            "source": "DAZN",
+            "title": "Lions expect Jahmyr Gibbs back against Vikings; both starting tackles injured",
+            "url": "https://www.dazn.com/en-US/news/football/jahmyr-gibbs-lions-vikings-return-injury-update-week-15/1ep473ucix82h197v3uuu1xb6q"
+          },
+          {
+            "source": "Daily Norseman",
+            "title": "Final injury report with injured-reserve list for both teams",
+            "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/103060/vikings-lions-final-injury-report"
+          }
+        ],
         "title": "Lions at Vikings",
-        "detail": "Sunday Night Football · NBC"
+        "when": "Sun Dec 20 · 5:20 PM PT"
       },
       {
-        "when": "Mon Dec 21 · 5:15 PM PT",
+        "detail": "Monday Night Football · ESPN/ABC",
+        "news": [
+          {
+            "source": "New England Patriots",
+            "title": "Week 15 injury report, updated Friday, December 18",
+            "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
+          },
+          {
+            "source": "Pats Pulpit",
+            "title": "Drake Maye remains sidelined; Tommy DeVito limited with chest injury",
+            "url": "https://www.patspulpit.com/new-england-patriots-news/147678/patriots-vs-chiefs-friday-injury-report-nine-project-as-limited-tommy-devito"
+          },
+          {
+            "source": "Field Level Media",
+            "title": "Patrick Mahomes expects to play despite left hamstring injury",
+            "url": "https://fieldlevelmedia.com/news/chiefs-qb-patrick-mahomes-expects-to-play-with-achy-left-hamstring/"
+          }
+        ],
         "title": "Patriots at Chiefs",
-        "detail": "Monday Night Football · ESPN/ABC"
+        "when": "Mon Dec 21 · 5:15 PM PT"
       }
     ],
     "quiet": [
@@ -111,38 +195,38 @@
       "F1: no race, season over — next Bahrain GP, Mar 14, 2027"
     ],
     "results": {
-      "label": "Dec 10–14",
-      "updated": "Wed Dec 16",
       "items": [
         {
-          "when": "Thu 10",
-          "text": "Colo Colo 3–0 O'Higgins (8–2 agg.)"
+          "text": "Colo Colo 3–0 O'Higgins (8–2 agg.)",
+          "when": "Thu 10"
         },
         {
-          "when": "Thu 10",
-          "text": "Vikings 10–9 Patriots"
+          "text": "Vikings 10–9 Patriots",
+          "when": "Thu 10"
         },
         {
-          "when": "Sat 12",
-          "text": "Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert"
+          "text": "Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert",
+          "when": "Sat 12"
         },
         {
-          "when": "Sun 13",
-          "text": "Universidad de Chile 1–1 Colo Colo (3–2 pens, Copa Chile final)"
+          "text": "Universidad de Chile 1–1 Colo Colo (3–2 pens, Copa Chile final)",
+          "when": "Sun 13"
         },
         {
-          "when": "Sun 13",
-          "text": "Seahawks 38–10 Giants"
+          "text": "Seahawks 38–10 Giants",
+          "when": "Sun 13"
         },
         {
-          "when": "Sun 13",
-          "text": "Bills 40–37 Packers"
+          "text": "Bills 40–37 Packers",
+          "when": "Sun 13"
         },
         {
-          "when": "Mon 14",
-          "text": "Jaguars 27–9 Steelers"
+          "text": "Jaguars 27–9 Steelers",
+          "when": "Mon 14"
         }
-      ]
+      ],
+      "label": "Dec 10–14",
+      "updated": "Wed Dec 16"
     },
     "timezone": "Seattle time (PT)",
     "title": "Weekend sports",
@@ -151,50 +235,50 @@
   "subtitle": "Weekend activities dashboard",
   "title": "CB-Dash",
   "weather": {
-    "title": "Redmond weather",
-    "updated": "Wed Dec 16",
     "days": [
       {
-        "day": "Thu 17",
         "date": "Dec 17",
-        "icon": "rain",
-        "rain": 100,
+        "day": "Thu 17",
         "high": 50,
-        "low": 45
+        "icon": "rain",
+        "low": 45,
+        "rain": 100
       },
       {
-        "day": "Fri 18",
         "date": "Dec 18",
-        "icon": "rain",
-        "rain": 91,
+        "day": "Fri 18",
         "high": 50,
-        "low": 40
+        "icon": "rain",
+        "low": 40,
+        "rain": 86
       },
       {
-        "day": "Sat 19",
         "date": "Dec 19",
+        "day": "Sat 19",
+        "high": 45,
         "icon": "rain",
-        "rain": 82,
-        "high": 46,
-        "low": 34
+        "low": 35,
+        "rain": 70
       },
       {
-        "day": "Sun 20",
         "date": "Dec 20",
+        "day": "Sun 20",
+        "high": 41,
         "icon": "rain",
-        "rain": 72,
-        "high": 42,
-        "low": 32
+        "low": 33,
+        "rain": 82
       },
       {
-        "day": "Mon 21",
         "date": "Dec 21",
-        "icon": "showers",
-        "rain": 35,
+        "day": "Mon 21",
         "high": 41,
-        "low": 30
+        "icon": "showers",
+        "low": 29,
+        "rain": 41
       }
-    ]
+    ],
+    "title": "Redmond weather",
+    "updated": "Fri Dec 18"
   },
   "weekend": "Dec 19–20, 2026"
 }
