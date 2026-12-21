@@ -3,75 +3,75 @@
     "clothing": "Drysuit both days",
     "days": [
       {
-        "date": "Dec 19",
+        "date": "Dec 26",
         "day": "Saturday",
         "facts": [
           [
             "Rain",
-            "67% 8am, 36–50% 9am–1pm, light rain"
+            "24% 8–9am, 52% 10am–1pm, light rain"
           ],
           [
             "Wind",
-            "3 mph S"
+            "12–14 mph E all window"
           ],
           [
             "Humidity",
-            "96–100%"
+            "73–77%"
           ],
           [
             "Air",
-            "40–44°F"
+            "42–47°F"
           ],
           [
             "Water+air",
-            "90–94°F"
+            "91–96°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Light rain likely at 8am, chance after; wind dropped since Monday but rain still decides. No early dodge.",
+        "summary": "Monday early look: wind 12–14 mph E all window and rain chance 52% from 10am decide it. No 7am dodge (12 mph). Five days out — shaky.",
         "tone": "bad",
         "verdict": "NO-GO"
       },
       {
-        "date": "Dec 20",
+        "date": "Dec 27",
         "day": "Sunday",
         "facts": [
           [
-            "Rain/snow",
-            "71–74% 8am–1pm"
+            "Rain",
+            "59% 8–9am, 31% 10am–1pm, light rain likely early"
           ],
           [
             "Wind",
-            "1–3 mph NNE"
+            "7 mph SSE 8–9am, 6 mph after"
           ],
           [
             "Humidity",
-            "100%"
+            "87–91%"
           ],
           [
             "Air",
-            "35–39°F"
+            "43–47°F"
           ],
           [
             "Water+air",
-            "85–89°F"
+            "92–96°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Rain/snow likely all window, worse than Monday. No early dodge.",
+        "summary": "Monday early look: light rain likely early (59%) and 7 mph SSE for 2 hours decide it. No 7am dodge. Six days out — shaky.",
         "tone": "bad",
         "verdict": "NO-GO"
       }
     ],
     "title": "Lake Sammamish fishing",
-    "updated": "Fri Dec 18",
-    "water": "50°F"
+    "updated": "Mon Dec 21",
+    "water": "49°F"
   },
   "sports": {
     "events": [
@@ -105,6 +105,7 @@
             "url": "https://www.seahawks.com/team/injury-report/"
           }
         ],
+        "result": "Result: Seahawks 25–17 Eagles",
         "title": "Seahawks at Eagles",
         "when": "Sat Dec 19 · 2:00 PM PT"
       },
@@ -132,6 +133,7 @@
             "url": "https://www.greenbaypressgazette.com/story/sports/nfl/packers/fans/2026/12/17/packers-host-dolphins-in-crucial-must-win-game-to-make-playoffs-green-bay-miami/93172882007/"
           }
         ],
+        "result": "Result: Packers 28–7 Dolphins",
         "title": "Dolphins at Packers",
         "when": "Sun Dec 20 · 10:00 AM PT"
       },
@@ -159,6 +161,7 @@
             "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/103060/vikings-lions-final-injury-report"
           }
         ],
+        "result": "Result: Lions 27–24 Vikings",
         "title": "Lions at Vikings",
         "when": "Sun Dec 20 · 5:20 PM PT"
       },
@@ -280,5 +283,5 @@
     "title": "Redmond weather",
     "updated": "Fri Dec 18"
   },
-  "weekend": "Dec 19–20, 2026"
+  "weekend": "Dec 26–27, 2026"
 }
