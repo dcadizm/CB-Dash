@@ -77,211 +77,201 @@
     "events": [
       {
         "detail": "Thursday Night Football · Prime Video",
-        "result": "Result: 49ers 31–21 Chargers",
-        "title": "49ers at Chargers",
-        "when": "Thu Dec 17 · 5:15 PM PT"
-      },
-      {
-        "detail": "NFL · FOX",
         "news": [
           {
             "source": "Philadelphia Eagles",
-            "title": "Eagles injury report: Goedert, Cooper, Ringo, Woolen out; Seahawks' Lawrence, Okada, Pritchett out",
-            "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15"
+            "title": "Eagles injury report: Milton, Barkley, Carter among non-participants ahead of Texans game",
+            "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
           },
           {
-            "source": "Bleacher Report",
-            "title": "Sirianni confirms Joe Milton III remains Eagles' starting QB vs. Seahawks (Hurts out for season)",
-            "url": "https://bleacherreport.com/articles/25545637-joe-miltons-qb1-status-clarified-eagles-nick-sirianni-after-being-pulled-loss-colts"
+            "source": "NBC Sports Philadelphia",
+            "title": "Barkley, Carter, Milton DNP again Tuesday; Goedert and DeVonta Smith full participants",
+            "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-injury-report-saquon-barkley-jalen-carter-listed-as-dnp/776198/"
           },
           {
-            "source": "NBC Sports",
-            "title": "Dallas Goedert ruled out, won't return vs. Seahawks on Saturday",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dallas-goedert-ruled-out-wont-return-vs-seahawks-on-saturday"
-          },
-          {
-            "source": "Seattle Seahawks",
-            "title": "Official Seahawks injury report table for Week 15 at Eagles",
-            "url": "https://www.seahawks.com/team/injury-report/"
+            "source": "Field Level Media",
+            "title": "Tanner McKee to start vs. Texans with Joe Milton out (high ankle sprain); Texans' To'oTo'o, Ingram DNP Tuesday",
+            "url": "https://fieldlevelmedia.com/nfl/eagles-turn-to-tanner-mckee-in-christmas-eve-clash-with-texans/"
           }
         ],
-        "result": "Result: Seahawks 25–17 Eagles",
-        "title": "Seahawks at Eagles",
-        "when": "Sat Dec 19 · 2:00 PM PT"
+        "title": "Texans at Eagles",
+        "when": "Thu Dec 24 · 5:15 PM PT"
+      },
+      {
+        "detail": "NFL · Netflix",
+        "news": [
+          {
+            "source": "Packers Wire",
+            "title": "First injury report: Jacobs, Watson limited for Packers; Gordon, Thieneman among five Bears who did not practice",
+            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/22/first-injury-report-for-packers-and-bears-in-week-16/93352391007/"
+          },
+          {
+            "source": "Packers Wire",
+            "title": "Caleb Williams back for rematch after missing Week 5; Bears secondary injuries to monitor",
+            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/22/packers-vs-bears-whats-changed-for-green-bays-rival-entering-week-16/93345135007/"
+          },
+          {
+            "source": "Sports Illustrated",
+            "title": "Williams, Parsons and Jacobs all available after missing first meeting; Loveland hoping to return for Bears",
+            "url": "https://www.si.com/nfl/bears/onsi/bears-packers-rematch-caleb-williams-differences"
+          }
+        ],
+        "title": "Packers at Bears",
+        "when": "Fri Dec 25 · 10:00 AM PT"
       },
       {
         "detail": "NFL · FOX",
         "news": [
           {
-            "source": "Green Bay Packers",
-            "title": "Packers list three questionable, rule out four vs. Dolphins (official Week 15 injury report)",
-            "url": "https://www.packers.com/news/packers-list-three-questionable-rule-out-four-vs-dolphins-week-15-injury-report"
+            "source": "Seattle Seahawks",
+            "title": "Week 16 injury report: Charbonnet, Jobe, Nelson DNP Tuesday; Lawrence, Okada, Pritchett full participants",
+            "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
           },
           {
-            "source": "Palm Beach Post",
-            "title": "Malik Willis status: Dolphins QB uncertain for Packers game, decision expected after Friday practice",
-            "url": "https://www.palmbeachpost.com/story/sports/nfl/dolphins/2026/12/18/malik-willis-status-for-dolphins-at-packers-game-updated-by-jeff-hafley/93293814007/"
+            "source": "Rams Wire",
+            "title": "Davante Adams, Josh Wallace return to practice (limited); Garrett, Young, Speights DNP for Rams",
+            "url": "https://theramswire.usatoday.com/story/sports/nfl/rams/2026/12/22/rams-seahawks-injury-report-davante-adams-josh-wallace-tuesday/93355258007/"
           },
           {
-            "source": "Packers Wire",
-            "title": "Breaking down Packers' final injury report of Week 15 vs. Dolphins",
-            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/18/breaking-down-packers-final-injury-report-of-week-15-vs-dolphins/93300658007/"
-          },
-          {
-            "source": "Green Bay Press-Gazette",
-            "title": "Packers face former quarterbacks Willis and McCord; what to know about Dolphins game, incl. Lambeau weather",
-            "url": "https://www.greenbaypressgazette.com/story/sports/nfl/packers/fans/2026/12/17/packers-host-dolphins-in-crucial-must-win-game-to-make-playoffs-green-bay-miami/93172882007/"
+            "source": "Sports Illustrated",
+            "title": "Adams has chance to play Friday; Charbonnet must clear concussion protocol",
+            "url": "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16"
           }
         ],
-        "result": "Result: Packers 28–7 Dolphins",
-        "title": "Dolphins at Packers",
-        "when": "Sun Dec 20 · 10:00 AM PT"
+        "title": "Rams at Seahawks",
+        "when": "Fri Dec 25 · 5:15 PM PT"
       },
       {
         "detail": "Sunday Night Football · NBC",
         "news": [
           {
-            "source": "Minnesota Vikings",
-            "title": "Final injury report: T.J. Hockenson questionable; seven Lions ruled out",
-            "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
+            "source": "TSN (AP)",
+            "title": "Trevor Lawrence expected to clear concussion protocol and play at Dallas; Cole Van Lanen out rest of regular season",
+            "url": "https://www.tsn.ca/nfl/article/jaguars-expect-qb-lawrence-to-clear-concussion-protocol-play-vs-cowboys/"
           },
           {
-            "source": "NBC Sports",
-            "title": "Jahmyr Gibbs cleared to play; Isiah Pacheco and Sione Vaki ruled out",
-            "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/hockenson-illness-chest-questionable-for-week-15"
+            "source": "Dallas Cowboys",
+            "title": "Shavon Revel fractured finger may require surgery; Cobie Durant in concussion protocol",
+            "url": "https://www.dallascowboys.com/news/updates-december-2026"
           },
           {
-            "source": "DAZN",
-            "title": "Lions expect Jahmyr Gibbs back against Vikings; both starting tackles injured",
-            "url": "https://www.dazn.com/en-US/news/football/jahmyr-gibbs-lions-vikings-return-injury-update-week-15/1ep473ucix82h197v3uuu1xb6q"
-          },
-          {
-            "source": "Daily Norseman",
-            "title": "Final injury report with injured-reserve list for both teams",
-            "url": "https://www.dailynorseman.com/minnesota-vikings-injuries/103060/vikings-lions-final-injury-report"
+            "source": "Jacksonville Jaguars",
+            "title": "Lawrence likely to return Sunday; Faalele likely to play, Van Lanen out",
+            "url": "https://www.jaguars.com/news/o-zone-back-to-back"
           }
         ],
-        "result": "Result: Lions 27–24 Vikings",
-        "title": "Lions at Vikings",
-        "when": "Sun Dec 20 · 5:20 PM PT"
+        "title": "Jaguars at Cowboys",
+        "when": "Sun Dec 27 · 5:20 PM PT"
       },
       {
         "detail": "Monday Night Football · ESPN/ABC",
         "news": [
           {
-            "source": "New England Patriots",
-            "title": "Week 15 injury report, updated Friday, December 18",
-            "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs"
+            "source": "ESPN",
+            "title": "Amon-Ra St. Brown rib scan brought good news; chance to play Monday vs. Giants",
+            "url": "https://www.espn.ph/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
           },
           {
-            "source": "Pats Pulpit",
-            "title": "Drake Maye remains sidelined; Tommy DeVito limited with chest injury",
-            "url": "https://www.patspulpit.com/new-england-patriots-news/147678/patriots-vs-chiefs-friday-injury-report-nine-project-as-limited-tommy-devito"
+            "source": "New York Post",
+            "title": "Giants cornerbacks banged up: Banks in concussion protocol, Adebo (shoulder) being tested, Newsome on IR",
+            "url": "https://nypost.com/2026/12/22/sports/giants-cornerbacks-banged-up-heading-into-battle-vs-lions/"
           },
           {
-            "source": "Field Level Media",
-            "title": "Patrick Mahomes expects to play despite left hamstring injury",
-            "url": "https://fieldlevelmedia.com/news/chiefs-qb-patrick-mahomes-expects-to-play-with-achy-left-hamstring/"
+            "source": "NBC Sports",
+            "title": "Campbell: St. Brown status for Monday uncertain; Vaki likely to play, Pacheco unclear",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-brown-received-good-news-on-rib-injury-especially-for-playoffs"
           }
         ],
-        "title": "Patriots at Chiefs",
-        "when": "Mon Dec 21 · 5:15 PM PT"
+        "title": "Giants at Lions",
+        "when": "Mon Dec 28 · 5:15 PM PT"
       }
     ],
     "quiet": [
       "La Roja: no match this weekend — next fixture not announced (Mar 2027 FIFA window)",
-      "Los Cóndores: no match this weekend — next fixture not announced",
-      "Colo Colo: no match, season over — lost Copa Chile final Dec 13",
+      "Los Cóndores: no match this weekend — next Feb 12, 2027 vs Ireland XV in Belfast (European tour)",
+      "Colo Colo: no match, season over — next Jan 19, 2027 vs Universidad Católica, Supercopa semifinal",
       "CF Montréal / Alexis Sánchez: no match, season over — next Feb 21, 2027 at Charlotte",
       "Sounders: no match, season over — next Feb 21, 2027 vs Real Salt Lake",
-      "UFC: no card this weekend — next Jan 16, 2027, Dallas",
+      "UFC: no card this weekend — next Jan 16, 2027, Dallas (Rodriguez vs Garcia)",
       "F1: no race, season over — next Bahrain GP, Mar 14, 2027"
     ],
     "results": {
       "items": [
         {
-          "text": "Colo Colo 3–0 O'Higgins (8–2 agg.)",
-          "when": "Thu 10"
+          "text": "49ers 31–21 Chargers",
+          "when": "Thu 17"
         },
         {
-          "text": "Vikings 10–9 Patriots",
-          "when": "Thu 10"
+          "text": "Seahawks 25–17 Eagles",
+          "when": "Sat 19"
         },
         {
-          "text": "Lopes KO R1 Oliveira; Pereira KO R2 Pavlovich; Pinas TKO R1 Ewert",
-          "when": "Sat 12"
+          "text": "Packers 28–7 Dolphins",
+          "when": "Sun 20"
         },
         {
-          "text": "Universidad de Chile 1–1 Colo Colo (3–2 pens, Copa Chile final)",
-          "when": "Sun 13"
+          "text": "Lions 27–24 Vikings",
+          "when": "Sun 20"
         },
         {
-          "text": "Seahawks 38–10 Giants",
-          "when": "Sun 13"
-        },
-        {
-          "text": "Bills 40–37 Packers",
-          "when": "Sun 13"
-        },
-        {
-          "text": "Jaguars 27–9 Steelers",
-          "when": "Mon 14"
+          "text": "Patriots 23–20 Chiefs",
+          "when": "Mon 21"
         }
       ],
-      "label": "Dec 10–14",
-      "updated": "Wed Dec 16"
+      "label": "Dec 17–21",
+      "updated": "Wed Dec 23"
     },
     "timezone": "Seattle time (PT)",
     "title": "Weekend sports",
-    "updated": "Wed Dec 16"
+    "updated": "Wed Dec 23"
   },
   "subtitle": "Weekend activities dashboard",
   "title": "CB-Dash",
   "weather": {
     "days": [
       {
-        "date": "Dec 17",
-        "day": "Thu 17",
-        "high": 50,
+        "date": "Dec 24",
+        "day": "Thu 24",
+        "high": 46,
         "icon": "rain",
-        "low": 45,
+        "low": 39,
         "rain": 100
       },
       {
-        "date": "Dec 18",
-        "day": "Fri 18",
-        "high": 50,
+        "date": "Dec 25",
+        "day": "Fri 25",
+        "high": 47,
         "icon": "rain",
-        "low": 40,
-        "rain": 86
+        "low": 38,
+        "rain": 87
       },
       {
-        "date": "Dec 19",
-        "day": "Sat 19",
-        "high": 45,
+        "date": "Dec 26",
+        "day": "Sat 26",
+        "high": 47,
         "icon": "rain",
-        "low": 35,
-        "rain": 70
+        "low": 39,
+        "rain": 91
       },
       {
-        "date": "Dec 20",
-        "day": "Sun 20",
-        "high": 41,
-        "icon": "rain",
-        "low": 33,
-        "rain": 82
-      },
-      {
-        "date": "Dec 21",
-        "day": "Mon 21",
-        "high": 41,
+        "date": "Dec 27",
+        "day": "Sun 27",
+        "high": 49,
         "icon": "showers",
-        "low": 29,
-        "rain": 41
+        "low": 39,
+        "rain": 26
+      },
+      {
+        "date": "Dec 28",
+        "day": "Mon 28",
+        "high": 49,
+        "icon": "cloudy",
+        "low": 39,
+        "rain": 25
       }
     ],
     "title": "Redmond weather",
-    "updated": "Fri Dec 18"
+    "updated": "Wed Dec 23"
   },
-  "weekend": "Dec 26–27, 2026"
+  "weekend": "Dec 24–28, 2026"
 }
