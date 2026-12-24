@@ -142,6 +142,28 @@
         "when": "Fri Dec 25 · 5:15 PM PT"
       },
       {
+        "detail": "NFL · CBS",
+        "news": [
+          {
+            "source": "New England Patriots",
+            "title": "Week 16 injury report: Maye, Henderson, Gilliam did not practice; DeVito limited (chest)",
+            "url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
+          },
+          {
+            "source": "Pats Pulpit",
+            "title": "Patriots vs. Jets Wednesday injury report: Maye, Henderson, Gilliam non-participants",
+            "url": "https://www.patspulpit.com/new-england-patriots-news/148275/patriots-vs-jets-wednesday-injury-report-treveyon-henderson-drake-maye-reggie-gilliam-non-participants"
+          },
+          {
+            "source": "New York Jets",
+            "title": "Jets injury report: David Bailey limited with hamstring; no Jets DNPs Wednesday",
+            "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-wednesday-12-23-2026"
+          }
+        ],
+        "title": "Patriots at Jets",
+        "when": "Sun Dec 27 · 10:00 AM PT"
+      },
+      {
         "detail": "Sunday Night Football · NBC",
         "news": [
           {
