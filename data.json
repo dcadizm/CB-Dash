@@ -8,30 +8,30 @@
         "facts": [
           [
             "Rain",
-            "24% 8–9am, 52% 10am–1pm, light rain"
+            "23% 8am, 19% 9am, 14% 10am, 94–95% 11am–1pm, light rain"
           ],
           [
             "Wind",
-            "12–14 mph E all window"
+            "18 mph SE 8–10am, 12 mph SE 11am–1pm"
           ],
           [
             "Humidity",
-            "73–77%"
+            "73–86%"
           ],
           [
             "Air",
-            "42–47°F"
+            "44–46°F"
           ],
           [
             "Water+air",
-            "91–96°F"
+            "92–94°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Monday early look: wind 12–14 mph E all window and rain chance 52% from 10am decide it. No 7am dodge (12 mph). Five days out — shaky.",
+        "summary": "Unchanged NO-GO since Monday: wind worsened to 12–18 mph SE all window and light rain near-certain from 11am. No 7am dodge (18 mph, 66% rain).",
         "tone": "bad",
         "verdict": "NO-GO"
       },
@@ -41,37 +41,37 @@
         "facts": [
           [
             "Rain",
-            "59% 8–9am, 31% 10am–1pm, light rain likely early"
+            "29% 8am and 9am, 5% 10am–1pm"
           ],
           [
             "Wind",
-            "7 mph SSE 8–9am, 6 mph after"
+            "6 mph SSE early, 5 mph SE from 10am"
           ],
           [
             "Humidity",
-            "87–91%"
+            "81–91%"
           ],
           [
             "Air",
-            "43–47°F"
+            "42–47°F"
           ],
           [
             "Water+air",
-            "92–96°F"
+            "90–95°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Monday early look: light rain likely early (59%) and 7 mph SSE for 2 hours decide it. No 7am dodge. Six days out — shaky.",
-        "tone": "bad",
-        "verdict": "NO-GO"
+        "summary": "Improved from Monday NO-GO to MAYBE-GO: rain chance down to 29% early and 5% from 10am, wind at or under 6 mph. No 7am gain (29%, 6 mph).",
+        "tone": "warn",
+        "verdict": "MAYBE-GO"
       }
     ],
     "title": "Lake Sammamish fishing",
-    "updated": "Mon Dec 21",
-    "water": "49°F"
+    "updated": "Fri Dec 25",
+    "water": "48°F"
   },
   "sports": {
     "events": [
@@ -94,6 +94,7 @@
             "url": "https://fieldlevelmedia.com/nfl/eagles-turn-to-tanner-mckee-in-christmas-eve-clash-with-texans/"
           }
         ],
+        "result": "Result: Texans 17–13 Eagles",
         "title": "Texans at Eagles",
         "when": "Thu Dec 24 · 5:15 PM PT"
       },
@@ -146,18 +147,18 @@
         "news": [
           {
             "source": "New England Patriots",
-            "title": "Week 16 injury report: Maye, Henderson, Gilliam did not practice; DeVito limited (chest)",
+            "title": "Thursday injury report: Maye, Henderson, Gilliam did not practice again; DeVito limited (chest)",
             "url": "https://www.patriots.com/news/week-16-injury-report-patriots-at-jets"
           },
           {
             "source": "Pats Pulpit",
-            "title": "Patriots vs. Jets Wednesday injury report: Maye, Henderson, Gilliam non-participants",
-            "url": "https://www.patspulpit.com/new-england-patriots-news/148275/patriots-vs-jets-wednesday-injury-report-treveyon-henderson-drake-maye-reggie-gilliam-non-participants"
+            "title": "Thursday injury report: Maye, Henderson, Gilliam sidelined again; Douglas upgraded to full participant",
+            "url": "https://www.patspulpit.com/new-england-patriots-news/148406/patriots-vs-jets-thursday-injury-report-treveyon-henderson-misses-second-practice"
           },
           {
             "source": "New York Jets",
-            "title": "Jets injury report: David Bailey limited with hamstring; no Jets DNPs Wednesday",
-            "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-wednesday-12-23-2026"
+            "title": "Jets Thursday injury report: Bailey, Parham, Ruckert limited; no Jets did-not-practice players",
+            "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-thursday-12-24-2026"
           }
         ],
         "title": "Patriots at Jets",
@@ -167,19 +168,19 @@
         "detail": "Sunday Night Football · NBC",
         "news": [
           {
-            "source": "TSN (AP)",
-            "title": "Trevor Lawrence expected to clear concussion protocol and play at Dallas; Cole Van Lanen out rest of regular season",
-            "url": "https://www.tsn.ca/nfl/article/jaguars-expect-qb-lawrence-to-clear-concussion-protocol-play-vs-cowboys/"
-          },
-          {
-            "source": "Dallas Cowboys",
-            "title": "Shavon Revel fractured finger may require surgery; Cobie Durant in concussion protocol",
-            "url": "https://www.dallascowboys.com/news/updates-december-2026"
+            "source": "ESPN",
+            "title": "Lawrence cleared concussion protocol and will start Sunday at Dallas",
+            "url": "https://www.espn.ph/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start"
           },
           {
             "source": "Jacksonville Jaguars",
-            "title": "Lawrence likely to return Sunday; Faalele likely to play, Van Lanen out",
-            "url": "https://www.jaguars.com/news/o-zone-back-to-back"
+            "title": "Hunter misses second practice with thumb injury; Allen also out Thursday, Lawrence full",
+            "url": "https://www.jaguars.com/news/thursday-quick-hits-hunter-misses-second-consecutive-practice"
+          },
+          {
+            "source": "Dallas Cowboys",
+            "title": "Cowboys updates: Bland to remain on IR for season; Revel fractured finger, Durant in concussion protocol",
+            "url": "https://www.dallascowboys.com/news/updates-december-2026"
           }
         ],
         "title": "Jaguars at Cowboys",
@@ -189,19 +190,19 @@
         "detail": "Monday Night Football · ESPN/ABC",
         "news": [
           {
-            "source": "ESPN",
-            "title": "Amon-Ra St. Brown rib scan brought good news; chance to play Monday vs. Giants",
-            "url": "https://www.espn.ph/nfl/story/_/id/50852208/lions-amon-ra-st-brown-gets-good-news-rib-injury"
+            "source": "Reuters",
+            "title": "St. Brown reveals broken rib, missed Thursday practice, trying to play Monday",
+            "url": "https://www.reuters.com/sports/lions-wr-amon-ra-st-brown-reveals-broken-rib-efforting-play-mnf--flm-2026-12-24/"
           },
           {
-            "source": "New York Post",
-            "title": "Giants cornerbacks banged up: Banks in concussion protocol, Adebo (shoulder) being tested, Newsome on IR",
-            "url": "https://nypost.com/2026/12/22/sports/giants-cornerbacks-banged-up-heading-into-battle-vs-lions/"
+            "source": "New York Giants",
+            "title": "Giants Thursday report: Adebo, Banks, Mooney, Runyan did not practice; Thibodeaux limited, Skattebo full",
+            "url": "https://www.giants.com/news/detroit-lions-nfl-playoff-picture-scenarios-nfc-east-standings-injury-report-roster-transactions"
           },
           {
-            "source": "NBC Sports",
-            "title": "Campbell: St. Brown status for Monday uncertain; Vaki likely to play, Pacheco unclear",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-amon-ra-st-brown-received-good-news-on-rib-injury-especially-for-playoffs"
+            "source": "Lions Wire",
+            "title": "Lions initial injury report: St. Brown, Miller did not practice Thursday; Pacheco limited, Vaki full",
+            "url": "https://lionswire.usatoday.com/story/sports/nfl/lions/2026/12/24/detroit-lions-release-initial-injury-report-vs-new-york-giants/93374982007/"
           }
         ],
         "title": "Giants at Lions",
@@ -262,38 +263,38 @@
       {
         "date": "Dec 25",
         "day": "Fri 25",
-        "high": 47,
-        "icon": "rain",
+        "high": 48,
+        "icon": "showers",
         "low": 38,
-        "rain": 87
+        "rain": 59
       },
       {
         "date": "Dec 26",
         "day": "Sat 26",
-        "high": 47,
+        "high": 48,
         "icon": "rain",
-        "low": 39,
-        "rain": 91
+        "low": 41,
+        "rain": 97
       },
       {
         "date": "Dec 27",
         "day": "Sun 27",
         "high": 49,
         "icon": "showers",
-        "low": 39,
-        "rain": 26
+        "low": 42,
+        "rain": 28
       },
       {
         "date": "Dec 28",
         "day": "Mon 28",
         "high": 49,
-        "icon": "cloudy",
-        "low": 39,
-        "rain": 25
+        "icon": "showers",
+        "low": 40,
+        "rain": 44
       }
     ],
     "title": "Redmond weather",
-    "updated": "Wed Dec 23"
+    "updated": "Fri Dec 25"
   },
   "weekend": "Dec 24–28, 2026"
 }
