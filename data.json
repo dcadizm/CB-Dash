@@ -3,74 +3,74 @@
     "clothing": "Drysuit both days",
     "days": [
       {
-        "date": "Dec 26",
+        "date": "Jan 2",
         "day": "Saturday",
         "facts": [
           [
             "Rain",
-            "23% 8am, 19% 9am, 14% 10am, 94–95% 11am–1pm, light rain"
+            "15% 8–9am, 18% 10am–1pm, slight chance light rain"
           ],
           [
             "Wind",
-            "18 mph SE 8–10am, 12 mph SE 11am–1pm"
+            "1–2 mph SE/SSE"
           ],
           [
             "Humidity",
-            "73–86%"
+            "95% 8am, falling to 86% by 1pm"
           ],
           [
             "Air",
-            "44–46°F"
+            "40–45°F"
           ],
           [
             "Water+air",
-            "92–94°F"
+            "88–93°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Unchanged NO-GO since Monday: wind worsened to 12–18 mph SE all window and light rain near-certain from 11am. No 7am dodge (18 mph, 66% rain).",
-        "tone": "bad",
-        "verdict": "NO-GO"
+        "summary": "Monday early look: slight chance of light rain (15–18%) and wind 1–2 mph. Humidity 95% at 8am easing after — fog watch. Forecast 5 days out can shift; no 7am gain.",
+        "tone": "good",
+        "verdict": "GO"
       },
       {
-        "date": "Dec 27",
+        "date": "Jan 3",
         "day": "Sunday",
         "facts": [
           [
             "Rain",
-            "29% 8am and 9am, 5% 10am–1pm"
+            "68% 8–9am, 72% 10am–1pm, light rain likely"
           ],
           [
             "Wind",
-            "6 mph SSE early, 5 mph SE from 10am"
+            "7 mph ESE 8am–12pm, 6 mph 1pm"
           ],
           [
             "Humidity",
-            "81–91%"
+            "82–84%"
           ],
           [
             "Air",
-            "42–47°F"
+            "42–46°F"
           ],
           [
             "Water+air",
-            "90–95°F"
+            "90–94°F"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Improved from Monday NO-GO to MAYBE-GO: rain chance down to 29% early and 5% from 10am, wind at or under 6 mph. No 7am gain (29%, 6 mph).",
-        "tone": "warn",
-        "verdict": "MAYBE-GO"
+        "summary": "Monday early look: light rain likely (68–72%) all window and wind 7 mph ESE for hours — both rules fail. No 7am dodge (68%, 7 mph). Forecast can shift.",
+        "tone": "bad",
+        "verdict": "NO-GO"
       }
     ],
     "title": "Lake Sammamish fishing",
-    "updated": "Fri Dec 25",
+    "updated": "Mon Dec 28",
     "water": "48°F"
   },
   "sports": {
@@ -117,6 +117,7 @@
             "url": "https://www.si.com/nfl/bears/onsi/bears-packers-rematch-caleb-williams-differences"
           }
         ],
+        "result": "Result: Bears 21–19 Packers",
         "title": "Packers at Bears",
         "when": "Fri Dec 25 · 10:00 AM PT"
       },
@@ -139,6 +140,7 @@
             "url": "https://www.si.com/nfl/rams/onsi/rams-seahawks-injury-report-davante-adams-byron-young-week-16"
           }
         ],
+        "result": "Result: Seahawks 20–13 Rams",
         "title": "Rams at Seahawks",
         "when": "Fri Dec 25 · 5:15 PM PT"
       },
@@ -161,6 +163,7 @@
             "url": "https://www.newyorkjets.com/news/jets-injury-report-week-16-vs-patriots-thursday-12-24-2026"
           }
         ],
+        "result": "Result: Jets 34–0 Patriots",
         "title": "Patriots at Jets",
         "when": "Sun Dec 27 · 10:00 AM PT"
       },
@@ -183,6 +186,7 @@
             "url": "https://www.dallascowboys.com/news/updates-december-2026"
           }
         ],
+        "result": "Result: Jaguars 30–24 Cowboys",
         "title": "Jaguars at Cowboys",
         "when": "Sun Dec 27 · 5:20 PM PT"
       },
@@ -296,5 +300,5 @@
     "title": "Redmond weather",
     "updated": "Fri Dec 25"
   },
-  "weekend": "Dec 24–28, 2026"
+  "weekend": "Jan 2–3, 2027"
 }
