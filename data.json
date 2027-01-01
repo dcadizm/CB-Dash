@@ -8,30 +8,30 @@
         "facts": [
           [
             "Rain",
-            "15% 8–9am, 18% 10am–1pm, slight chance light rain"
+            "0–1%, dry, partly to mostly sunny"
           ],
           [
             "Wind",
-            "1–2 mph SE/SSE"
+            "1 mph SE/S"
           ],
           [
             "Humidity",
-            "95% 8am, falling to 86% by 1pm"
+            "96% 8–9am, 92% 10am, falling to 80% by 1pm"
           ],
           [
             "Air",
-            "40–45°F"
+            "34–43°F"
           ],
           [
             "Water+air",
-            "88–93°F"
+            "81–90°F (water 47°F)"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Monday early look: slight chance of light rain (15–18%) and wind 1–2 mph. Humidity 95% at 8am easing after — fog watch. Forecast 5 days out can shift; no 7am gain.",
+        "summary": "Friday updated verdict: rain chance dropped to 0–1% (was 15–18% Monday), wind 1 mph. Humidity 96% at 8–9am easing after — early fog watch, no dense fog forecast. Colder than Monday: 34–43°F. No 7am gain.",
         "tone": "good",
         "verdict": "GO"
       },
@@ -41,37 +41,37 @@
         "facts": [
           [
             "Rain",
-            "68% 8–9am, 72% 10am–1pm, light rain likely"
+            "78% 8–9am, 84% 10am–1pm, light rain"
           ],
           [
             "Wind",
-            "7 mph ESE 8am–12pm, 6 mph 1pm"
+            "3 mph SE/ESE, 2 mph by 1pm"
           ],
           [
             "Humidity",
-            "82–84%"
+            "86–90%"
           ],
           [
             "Air",
-            "42–46°F"
+            "39–43°F"
           ],
           [
             "Water+air",
-            "90–94°F"
+            "86–90°F (water 47°F)"
           ],
           [
             "Thunder",
             "None"
           ]
         ],
-        "summary": "Monday early look: light rain likely (68–72%) all window and wind 7 mph ESE for hours — both rules fail. No 7am dodge (68%, 7 mph). Forecast can shift.",
+        "summary": "Friday updated verdict: light rain 78–84% all window (was 68–72% Monday) — rain rule fails. Wind eased to 2–3 mph (was 7 mph). No 7am dodge (78% rain).",
         "tone": "bad",
         "verdict": "NO-GO"
       }
     ],
     "title": "Lake Sammamish fishing",
-    "updated": "Mon Dec 28",
-    "water": "48°F"
+    "updated": "Fri Jan 1",
+    "water": "47°F"
   },
   "sports": {
     "events": [
@@ -94,6 +94,7 @@
             "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/28/ravens-bengals-injury-report-kyle-hamilton-marlon-humphrey-week-17/93403880007/"
           }
         ],
+        "result": "Result: Bengals 37–30 Ravens (OT)",
         "title": "Ravens at Bengals",
         "when": "Thu Dec 31 · 5:15 PM PT"
       },
@@ -101,19 +102,14 @@
         "detail": "NFL · CBS",
         "news": [
           {
+            "source": "Seattle Seahawks",
+            "title": "Thursday report: Charbonnet full again after concussion; Jobe DNP Thursday; Panthers' Waller and Lewis DNP",
+            "url": "https://www.seahawks.com/news/week-17-injury-report-seahawks-at-panthers-x1658?utm_source=bleacherreport&utm_medium=referral"
+          },
+          {
             "source": "Sports Illustrated",
-            "title": "Charbonnet (concussion), Jobe and Irv Charles questionable for Seahawks; Lewis, Ekwonu, Waller questionable for Panthers",
-            "url": "https://www.si.com/betting/seahawks-vs-panthers-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
-          },
-          {
-            "source": "Carolina Panthers",
-            "title": "Panthers guard Damien Lewis week-to-week with knee injury; return vs Seahawks would go down to the wire",
-            "url": "https://www.panthers.com/news/dave-canales-damien-lewis-week-to-week-with-knee-injury"
-          },
-          {
-            "source": "NBC Sports",
-            "title": "Macdonald hopeful Charbonnet plays Week 17 after concussion protocol",
-            "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+            "title": "Lawrence and Nelson missed a second day Thursday; Hall and Wilson upgraded to full participation",
+            "url": "https://www.si.com/nfl/seahawks/onsi/seahawks-injury-report-gives-fans-reasons-worry-about-defense"
           }
         ],
         "title": "Seahawks at Panthers",
@@ -123,19 +119,14 @@
         "detail": "Sunday Night Football · NBC",
         "news": [
           {
-            "source": "ESPN",
-            "title": "Maye will not practice this week and is out vs Broncos; DeVito starts again, Elliss in concussion protocol",
-            "url": "https://www.espn.ph/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos"
+            "source": "NBC Sports",
+            "title": "Thursday: Stevenson downgraded to DNP (knee); Maye, Elliss, Muasau and Obiazor also out of practice",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday"
           },
           {
             "source": "New England Patriots",
-            "title": "Vrabel Dec 28: Maye won't practice this week, regular-season return still possible",
-            "url": "https://www.patriots.com/news/transcript-head-coach-mike-vrabel-press-conference-12-28"
-          },
-          {
-            "source": "Sports Illustrated",
-            "title": "Broncos injury list: Singleton, Cooper, Moss questionable; Patriots list Maye out",
-            "url": "https://www.si.com/betting/broncos-vs-patriots-prediction-odds-spread-injuries-trends-for-sunday-night-football-in-nfl-week-17-2026"
+            "title": "Official Week 17 report: Maye (fibula) and Elliss (concussion) DNP, DeVito limited (chest); Singleton DNP for Broncos",
+            "url": "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos"
           }
         ],
         "title": "Broncos at Patriots",
@@ -145,19 +136,14 @@
         "detail": "Monday Night Football · ESPN/ABC",
         "news": [
           {
-            "source": "Green Bay Packers",
-            "title": "LaFleur: Zeitler 50-50 to return vs Texans; Cisse's chances lower with ankle injury",
-            "url": "https://www.packers.com/news/regardless-of-playoff-chances-packers-expecting-dogfight-vs-texans-dec-28-2026"
+            "source": "Houston Texans",
+            "title": "Thursday report: Jacobs, Cisse and Hadden DNP for Packers, Zeitler limited; six Texans DNP including Dell and Marks",
+            "url": "https://www.houstontexans.com/news/week-17-injury-report-texans-at-packers"
           },
           {
-            "source": "Milwaukee Journal Sentinel",
-            "title": "Packers playoff hopes could end before kickoff if Seahawks win or tie Sunday at Carolina",
-            "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/12/28/packers-playoffs-odds-nfc-north-standings-remaining-schedule/93402618007/"
-          },
-          {
-            "source": "NBC Sports",
-            "title": "Week 17 injury tracker: Reed neck injury timeline unclear for Packers",
-            "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-17-injury-report-updates-on-bijan-robinson-drake-london-davante-adams-and-jahmyr-gibbs"
+            "source": "Field Level Media",
+            "title": "Jacobs missed Thursday walkthrough (quadriceps); six Texans sat out Thursday, Barmore and Hall limited",
+            "url": "https://fieldlevelmedia.com/nfl/with-playoff-fate-out-of-their-control-packers-set-sights-on-texans/"
           }
         ],
         "title": "Texans at Packers",
@@ -222,38 +208,38 @@
       {
         "date": "Jan 1",
         "day": "Fri 1",
-        "high": 46,
-        "icon": "partly",
+        "high": 47,
+        "icon": "cloudy",
         "low": 35,
-        "rain": 13
+        "rain": 12
       },
       {
         "date": "Jan 2",
         "day": "Sat 2",
         "high": 44,
-        "icon": "cloudy",
-        "low": 37,
-        "rain": 74
+        "icon": "partly",
+        "low": 36,
+        "rain": 79
       },
       {
         "date": "Jan 3",
         "day": "Sun 3",
-        "high": 45,
+        "high": 44,
         "icon": "rain",
-        "low": 37,
-        "rain": 74
+        "low": 36,
+        "rain": 84
       },
       {
         "date": "Jan 4",
         "day": "Mon 4",
-        "high": 46,
+        "high": 45,
         "icon": "rain",
         "low": 40,
-        "rain": 67
+        "rain": 91
       }
     ],
     "title": "Redmond weather",
-    "updated": "Wed Dec 30"
+    "updated": "Fri Jan 1"
   },
   "weekend": "Dec 31–Jan 4"
 }
